@@ -1,0 +1,7 @@
+{
+  "uuid": "eye-gaze@eye.local",
+  "name": "Eye Gaze Window Focus",
+  "description": "D-Bus service to expose window positions and activate windows for eye tracking",
+  "shell-version": ["49"],
+  "version": 1
+}
